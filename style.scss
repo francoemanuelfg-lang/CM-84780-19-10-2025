@@ -1,0 +1,484 @@
+
+$bg-dark: #212529;
+$accent: #ee9b00;
+$accent-strong: #fb8b24;
+$text-light: #dee2e6;
+$text-dark: #212529;
+$max-img-width: 800px;
+
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto Mono", sans-serif;
+  font-weight: 500;
+  background-color: $bg-dark;
+  margin: 2em 4em;
+  padding-top: 88px;
+  color: $text-light;
+
+  @media (max-width: $bp-sm) {
+    padding-top: 78px;
+    margin: 1rem;
+  }
+}
+
+header {
+  position: static;
+  background-color: $accent;
+  text-align: center;
+  color: $text-light;
+  padding: 1.5em;
+  border: 5px solid $accent-strong;
+  border-radius: 10px;
+
+  h1 {
+    font-size: 48px;
+    color: $text-dark;
+  }
+}
+
+.navbar {
+  &.site-offcanvas-navbar {
+    background-color: $accent;
+    border-bottom: 5px solid $accent-strong;
+    box-shadow: none;
+
+    .navbar-brand {
+      color: $text-dark;
+      font-family: "Josefin Sans", sans-serif;
+      text-transform: uppercase;
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23212529' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+
+    .nav-link {
+      color: $text-dark !important;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+
+    .nav-link.active {
+      border-bottom: 3px solid $accent-strong;
+      border-radius: 5px;
+    }
+  }
+}
+
+.site-offcanvas {
+  background-color: $accent;
+  color: $text-dark;
+  border-left: 5px solid $accent-strong;
+
+  .offcanvas-title {
+    color: $text-dark;
+    font-family: "Josefin Sans", sans-serif;
+    text-transform: uppercase;
+  }
+
+  .dropdown-menu {
+    background-color: $accent;
+    border: 3px solid $accent-strong;
+  }
+
+  .dropdown-item {
+    color: $text-dark;
+    &:hover {
+      background-color: rgba(33,37,41,0.06);
+    }
+  }
+
+  .form-control {
+    border: 3px solid $accent-strong;
+    border-radius: 8px;
+    background-color: $text-light;
+    color: $text-dark;
+  }
+}
+
+.btn-site {
+  background-color: $accent;
+  border: 4px solid $accent-strong;
+  color: $text-dark;
+  border-radius: 8px;
+  font-family: "Roboto Mono", monospace;
+}
+
+@media (min-width: $bp-lg) {
+  .site-offcanvas-navbar .collapse.navbar-collapse {
+    display: flex;
+  }
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  color: $text-light;
+  font-size: 20px;
+
+  p {
+    margin: 1em;
+  }
+
+  .comienzo {
+    h2 {
+      text-transform: uppercase;
+      color: $text-dark;
+      background-color: $accent;
+      border: 5px solid $accent-strong;
+      border-radius: 10px;
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      margin: 0.5rem auto;
+    }
+
+    p {
+      color: $text-light;
+    }
+  }
+}
+
+h2, h3 {
+  color: $text-dark;
+}
+
+.hist {
+  img {
+    max-width: 650px;
+    width: 100%;
+    height: auto;
+    margin: 1em auto;
+    border: 2px solid $accent-strong;
+    border-radius: 8px;
+    display: block;
+  }
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (max-width: 1300px) {
+  .hist {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: auto;
+  gap: 0.25rem;
+
+  @media (max-width: $bp-sm) {
+    grid-template-columns: 1fr;
+  }
+
+  .nombre, .apellido, .correo, .telefono, .edad, .pais, .genero {
+    display: flex;
+    margin: 0.2em;
+    align-items: center;
+    flex-direction: column;
+
+    label {
+      margin: 0.1em;
+      color: $text-light;
+    }
+
+    input, select {
+      color: $text-dark;
+      text-align: center;
+      border-radius: 8px;
+      border: 3px solid $accent-strong;
+      padding: 0.4rem;
+      width: 100%;
+    }
+
+    select {
+      appearance: none;
+    }
+  }
+}
+
+.mensaje {
+  display: flex;
+  margin: 0.2em;
+  align-items: center;
+  flex-direction: column;
+
+  label {
+    margin: 0.1em;
+    color: $text-light;
+  }
+
+  textarea {
+    color: $text-dark;
+    text-align: center;
+    border-radius: 8px;
+    border: 3px solid $accent-strong;
+    padding: 0.5rem;
+    width: 500px;
+    resize:none;
+  }
+}
+
+@media (max-width: 575px ) {
+  .mensaje {
+    textarea{
+      width: 50%;
+    }
+  }
+}
+
+
+.boton-enviar {
+  display: flex;
+  flex-direction: column;
+  margin: 1em;
+  align-items: center;
+
+  button {
+    background-color: $accent;
+    border: 4px solid $accent-strong;
+    border-radius: 8px;
+    color: $text-dark;
+    height: 40px;
+    width: 150px;
+    font-family:"Roboto Mono", sans-serif;
+    cursor: pointer;
+  }
+}
+
+.carousel-inner {
+  align-items: center;
+  justify-content: center;
+  max-width: $max-img-width;
+  margin: 0 auto;
+}
+
+.link_manual {
+  text-align: center;
+  padding: 0.5em;
+
+  a {
+    background-color: $accent;
+    color: $text-dark;
+    border-radius: 5px;
+    border: 3px solid $accent-strong;
+    padding: 0.25rem 0.5rem;
+    display: inline-block;
+  }
+}
+
+.contenedor-seccion {
+  p {
+    text-align: center;
+    color: $text-light;
+    font-size: 20px;
+  }
+}
+
+.showcase {
+  margin-top: 1rem;
+
+  .container-fluid {
+    background-color: $accent;
+    padding: 0;
+    border-radius: 4px;
+
+    .row {
+      .showcase-img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+      }
+
+      .showcase-text {
+        padding: 1rem;
+        color: $text-dark;
+      }
+    }
+  }
+}
+
+/* Renault blocks */
+.renault_12_ts {
+  background-color: $accent;
+  border-radius: 8px;
+  border: 5px solid $accent-strong;
+  margin: 0.5em 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  img {
+    max-width: 550px;
+    margin: 1em auto;
+    border: 5px solid $accent-strong;
+    border-radius: 8px;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  h2 {
+    color: $text-dark;
+    margin: 0.5em;
+    text-align: center;
+  }
+
+  p {
+    color: $text-dark;
+    text-align: center;
+  }
+}
+
+.renault_12_ts_break {
+  background-color: #343C44;
+  border-radius: 8px;
+  margin: 0.5em 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  img {
+    max-width: 350px;
+    width: 100%;
+    height: auto;
+    margin: 1em auto;
+    border: 2px solid white;
+    border-radius: 8px;
+    display: block;
+  }
+
+  h2 {
+    text-align: center;
+    color: #e2e2e2;
+    margin: 0.5em;
+    padding: 16px;
+  }
+}
+
+.renault_12_ts_video {
+  text-align: center;
+  background-color: $accent;
+  border-radius: 8px;
+  border: 5px solid $accent-strong;
+  margin: 0.5em 0;
+
+  video {
+    border-radius: 30px;
+    margin: 0.5em auto;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  h2 {
+    margin: 1em;
+    text-transform: uppercase;
+    color: $text-dark;
+    font-size: 30px;
+  }
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+
+  h2 {
+    text-align: center;
+  }
+}
+
+footer {
+  text-align: center;
+  color: $text-dark;
+  font-size: 15px;
+  background-color: $accent;
+  padding: 0.5em;
+  border: 3px solid $accent-strong;
+  border-radius: 5px;
+}
+
+.acercade {
+  img {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    margin: 1em auto;
+    border: 2px solid $accent-strong;
+    border-radius: 8px;
+    display: block;
+  }
+
+  h2 {
+    text-transform: uppercase;
+    color: $text-dark;
+    background-color: $accent;
+    border: 5px solid $accent-strong;
+    border-radius: 10px;
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+  }
+}
+
+.renault12tsmio {
+  img {
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    margin: 1em auto;
+    border: 2px solid $accent-strong;
+    border-radius: 8px;
+    display: block;
+  }
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+@media (max-width: $bp-sm) {
+  body {
+    font-size: 16px;
+  }
+
+  .hist img {
+    max-width: 100%;
+    margin: 1em auto;
+  }
+
+  .manuales {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .renault_12_ts {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .showcase .row {
+    flex-direction: column;
+  }
+
+  .comienzo p {
+    padding: 0 0.5rem;
+  }
+}

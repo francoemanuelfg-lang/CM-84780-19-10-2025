@@ -1,604 +1,420 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-
-body{
-    font-family: "Roboto Mono", sans-serif;
-    font-weight: 500;
-    background-color: #212529;
-    margin: 2em 4em;
-}
-
-
-header {
-    position:static;
-    background-color: #ee9b00;
-    text-align: center;
-    color: #dee2e6;
-    padding: 1.5em;
-    border: 5px solid #fb8b24;
-    border-radius:10px;
-}
-
-.site-offcanvas-navbar {
-    background-color: #ee9b00;
-    border-bottom: 5px solid #fb8b24;
-    box-shadow: none;
-}
-
-.site-offcanvas-navbar .navbar-brand {
-    color: #212529;
-    font-family: "Josefin Sans", sans-serif;
-    text-transform: uppercase;
-}
-
-.site-offcanvas-navbar .navbar-toggler-icon {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23212529' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
-}
-
-.site-offcanvas-navbar .nav-link {
-    color: #212529 !important;
-    font-weight: 500;
-    text-transform: uppercase;
-}
-
-.site-offcanvas-navbar .nav-link.active {
-    border-bottom: 3px solid #fb8b24;
-    border-radius: 5px;
-}
-
-.site-offcanvas {
-    background-color: #ee9b00;
-    color: #212529;
-    border-left: 5px solid #fb8b24;
-}
-
-
-.site-offcanvas .offcanvas-title {
-    color: #212529;
-    font-family: "Josefin Sans", sans-serif;
-    text-transform: uppercase;
-}
-
-.site-offcanvas .dropdown-menu {
-    background-color: #ee9b00;
-    border: 3px solid #fb8b24;
-}
-.site-offcanvas .dropdown-item {
-    color: #212529;
-}
-.site-offcanvas .dropdown-item:hover {
-    background-color: rgba(33,37,41,0.06);
-}
-
-.site-offcanvas .form-control {
-    border: 3px solid #fb8b24;
-    border-radius: 8px;
-    background-color: #dee2e6;
-    color: #212529;
-}
-
-.btn-site {
-    background-color: #ee9b00;
-    border: 4px solid #fb8b24;
-    color: #212529;
-    border-radius: 8px;
-    font-family: "Roboto Mono", monospace;
-}
-
-@media (min-width: 992px) {
-    .site-offcanvas-navbar .collapse.navbar-collapse {
-        display: flex !important;
-    }
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    padding-top: 88px;
+  font-family: "Roboto Mono", sans-serif;
+  font-weight: 500;
+  background-color: #212529;
+  margin: 2em 4em;
+  padding-top: 88px;
+  color: #dee2e6;
+}
+@media (max-width: 576px) {
+  body {
+    padding-top: 78px;
+    margin: 1rem;
+  }
+}
+
+header {
+  position: static;
+  background-color: #ee9b00;
+  text-align: center;
+  color: #dee2e6;
+  padding: 1.5em;
+  border: 5px solid #fb8b24;
+  border-radius: 10px;
+}
+header h1 {
+  font-size: 48px;
+  color: #212529;
+}
+
+.navbar.site-offcanvas-navbar {
+  background-color: #ee9b00;
+  border-bottom: 5px solid #fb8b24;
+  box-shadow: none;
+}
+.navbar.site-offcanvas-navbar .navbar-brand {
+  color: #212529;
+  font-family: "Josefin Sans", sans-serif;
+  text-transform: uppercase;
+}
+.navbar.site-offcanvas-navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23212529' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.navbar.site-offcanvas-navbar .nav-link {
+  color: #212529 !important;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.navbar.site-offcanvas-navbar .nav-link.active {
+  border-bottom: 3px solid #fb8b24;
+  border-radius: 5px;
+}
+
+.site-offcanvas {
+  background-color: #ee9b00;
+  color: #212529;
+  border-left: 5px solid #fb8b24;
+}
+.site-offcanvas .offcanvas-title {
+  color: #212529;
+  font-family: "Josefin Sans", sans-serif;
+  text-transform: uppercase;
+}
+.site-offcanvas .dropdown-menu {
+  background-color: #ee9b00;
+  border: 3px solid #fb8b24;
+}
+.site-offcanvas .dropdown-item {
+  color: #212529;
+}
+.site-offcanvas .dropdown-item:hover {
+  background-color: rgba(33, 37, 41, 0.06);
+}
+.site-offcanvas .form-control {
+  border: 3px solid #fb8b24;
+  border-radius: 8px;
+  background-color: #dee2e6;
+  color: #212529;
+}
+
+.btn-site {
+  background-color: #ee9b00;
+  border: 4px solid #fb8b24;
+  color: #212529;
+  border-radius: 8px;
+  font-family: "Roboto Mono", monospace;
+}
+
+@media (min-width: 992px) {
+  .site-offcanvas-navbar .collapse.navbar-collapse {
+    display: flex;
+  }
+}
+main {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  color: #dee2e6;
+  font-size: 20px;
+}
+main p {
+  margin: 1em;
+}
+main .comienzo h2 {
+  text-transform: uppercase;
+  color: #212529;
+  background-color: #ee9b00;
+  border: 5px solid #fb8b24;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  margin: 0.5rem auto;
+}
+main .comienzo p {
+  color: #dee2e6;
+}
+
+h2, h3 {
+  color: #212529;
+}
+
+.hist img {
+  max-width: 650px;
+  width: 100%;
+  height: auto;
+  margin: 1em auto;
+  border: 2px solid #fb8b24;
+  border-radius: 8px;
+  display: block;
+}
+.hist {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (max-width: 1300px) {
+  .hist {
+    display: flex;
+    flex-direction: column;
+  }
+}
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: auto;
+  gap: 0.25rem;
+}
+@media (max-width: 576px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+}
+form .nombre, form .apellido, form .correo, form .telefono, form .edad, form .pais, form .genero {
+  display: flex;
+  margin: 0.2em;
+  align-items: center;
+  flex-direction: column;
+}
+form .nombre label, form .apellido label, form .correo label, form .telefono label, form .edad label, form .pais label, form .genero label {
+  margin: 0.1em;
+  color: #dee2e6;
+}
+form .nombre input, form .nombre select, form .apellido input, form .apellido select, form .correo input, form .correo select, form .telefono input, form .telefono select, form .edad input, form .edad select, form .pais input, form .pais select, form .genero input, form .genero select {
+  color: #212529;
+  text-align: center;
+  border-radius: 8px;
+  border: 3px solid #fb8b24;
+  padding: 0.4rem;
+  width: 100%;
+}
+form .nombre select, form .apellido select, form .correo select, form .telefono select, form .edad select, form .pais select, form .genero select {
+  appearance: none;
+}
+
+.mensaje {
+  display: flex;
+  margin: 0.2em;
+  align-items: center;
+  flex-direction: column;
+}
+.mensaje label {
+  margin: 0.1em;
+  color: #dee2e6;
+}
+.mensaje textarea {
+  color: #212529;
+  text-align: center;
+  border-radius: 8px;
+  border: 3px solid #fb8b24;
+  padding: 0.5rem;
+  width: 500px;
+  resize: none;
+}
+
+@media (max-width: 575px) {
+  .mensaje textarea {
+    width: 50%;
+  }
+}
+.boton-enviar {
+  display: flex;
+  flex-direction: column;
+  margin: 1em;
+  align-items: center;
+}
+.boton-enviar button {
+  background-color: #ee9b00;
+  border: 4px solid #fb8b24;
+  border-radius: 8px;
+  color: #212529;
+  height: 40px;
+  width: 150px;
+  font-family: "Roboto Mono", sans-serif;
+  cursor: pointer;
+}
+
+.carousel-inner {
+  align-items: center;
+  justify-content: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.link_manual {
+  text-align: center;
+  padding: 0.5em;
+}
+.link_manual a {
+  background-color: #ee9b00;
+  color: #212529;
+  border-radius: 5px;
+  border: 3px solid #fb8b24;
+  padding: 0.25rem 0.5rem;
+  display: inline-block;
+}
+
+.contenedor-seccion p {
+  text-align: center;
+  color: #dee2e6;
+  font-size: 20px;
+}
+
+.showcase {
+  margin-top: 1rem;
+}
+.showcase .container-fluid {
+  background-color: #ee9b00;
+  padding: 0;
+  border-radius: 4px;
+}
+.showcase .container-fluid .row .showcase-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.showcase .container-fluid .row .showcase-text {
+  padding: 1rem;
+  color: #212529;
+}
+
+/* Renault blocks */
+.renault_12_ts {
+  background-color: #ee9b00;
+  border-radius: 8px;
+  border: 5px solid #fb8b24;
+  margin: 0.5em 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.renault_12_ts img {
+  max-width: 550px;
+  margin: 1em auto;
+  border: 5px solid #fb8b24;
+  border-radius: 8px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.renault_12_ts h2 {
+  color: #212529;
+  margin: 0.5em;
+  text-align: center;
+}
+.renault_12_ts p {
+  color: #212529;
+  text-align: center;
+}
+
+.renault_12_ts_break {
+  background-color: #343C44;
+  border-radius: 8px;
+  margin: 0.5em 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.renault_12_ts_break img {
+  max-width: 350px;
+  width: 100%;
+  height: auto;
+  margin: 1em auto;
+  border: 2px solid white;
+  border-radius: 8px;
+  display: block;
+}
+.renault_12_ts_break h2 {
+  text-align: center;
+  color: #e2e2e2;
+  margin: 0.5em;
+  padding: 16px;
+}
+
+.renault_12_ts_video {
+  text-align: center;
+  background-color: #ee9b00;
+  border-radius: 8px;
+  border: 5px solid #fb8b24;
+  margin: 0.5em 0;
+}
+.renault_12_ts_video video {
+  border-radius: 30px;
+  margin: 0.5em auto;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.renault_12_ts_video h2 {
+  margin: 1em;
+  text-transform: uppercase;
+  color: #212529;
+  font-size: 30px;
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+}
+.texto h2 {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  color: #212529;
+  font-size: 15px;
+  background-color: #ee9b00;
+  padding: 0.5em;
+  border: 3px solid #fb8b24;
+  border-radius: 5px;
+}
+
+.acercade img {
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+  margin: 1em auto;
+  border: 2px solid #fb8b24;
+  border-radius: 8px;
+  display: block;
+}
+.acercade h2 {
+  text-transform: uppercase;
+  color: #212529;
+  background-color: #ee9b00;
+  border: 5px solid #fb8b24;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+}
+
+.renault12tsmio img {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+  margin: 1em auto;
+  border: 2px solid #fb8b24;
+  border-radius: 8px;
+  display: block;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
 @media (max-width: 576px) {
-    body {
-        padding-top: 78px;
-    }
-}
-
-h1 {
-    font-size: 48px;
-    color: #212529;
-}
-
-
-h3 {
-    color: #212529;
-}
-
-main {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    color: #e2e2e2;
-    font-size: 20px;
-}
-
-main p {
-    margin: 1em;
-}
-
-
-.comienzo h2{
-    text-transform: uppercase;
-    color: #212529;
-    background-color: #ee9b00;
-    border: 5px solid #fb8b24;
-    border-radius: 10px;
-}
-
-
-
-.hist1 h2 {
-    position:sticky;
-    text-transform: uppercase;
-    color: #212529;
-    background-color: #ee9b00;
-    border: 5px solid #fb8b24;
-    border-radius: 10px;
-}
-
-
-.hist img {
-    max-width: 650px;
-    margin: 1em;
-    border: 2px solid #fb8b24;
-    border-radius: 8px;
-}
-
-
-.hist2 h2{
-    text-transform: uppercase;
-    color: #212529;
-    background-color: #ee9b00;
-    border: 5px solid #fb8b24;
-    border-radius: 10px;
-}
-
-
-.hist3 h2{
-    text-transform: uppercase;
-    color: #212529;
-    background-color: #ee9b00;
-    border: 5px solid #fb8b24;
-    border-radius: 10px;
-}
-
-
-.hist4 h2{
-    text-transform: uppercase;
-    color: #212529;
-    background-color: #ee9b00;
-    border: 5px solid #fb8b24;
-    border-radius: 10px;
-}
-
-form {
+  body {
+    font-size: 16px;
+  }
+  .hist img {
+    max-width: 100%;
+    margin: 1em auto;
+  }
+  .manuales {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    margin: auto;
-}
-
-.manuales {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    align-items: center;
-}
-
-
-.nombre {
-    display: flex;
-    margin: 0.2em;
-    align-items: center;
-    flex-direction:column;
-}
-
-
-.nombre label {
-    margin: 0.1em;
-    color: #dee2e6;
-}
-
-
-.nombre input {
-    color: #212529;
-    text-align: center;
-    border-radius: 8px;
-    border: 3px solid #fb8b24
-}
-
-
-.apellido {
-    display: flex;
-    margin: 0.2em;
-    align-items: center;
-    flex-direction:column;
-}
-
-
-.apellido label {
-    margin: 0.1em;
-    color: #dee2e6;
-}
-
-
-.apellido input {
-    color: #212529;
-    text-align: center;
-    border-radius: 8px;
-    border: 3px solid #fb8b24
-}
-
-
-.correo {
-    display: flex;
-    margin: 0.2em;
-    align-items: center;
-    flex-direction:column;
-}
-
-
-.correo label {
-    margin: 0.1em;
-    color: #dee2e6;
-}
-
-
-.correo input {
-    color: #212529;
-    text-align: center;
-    border-radius: 8px;
-    border: 3px solid #fb8b24
-}
-
-
-.telefono {
-    display: flex;
-    margin: 0.2em;
-    align-items: center;
-    flex-direction:column;
-}
-
-
-.telefono label {
-    margin: 0.1em;
-    color: #dee2e6;
-}
-
-.telefono input {
-    color: #212529;
-    text-align: center;
-    border-radius: 8px;
-    border: 3px solid #fb8b24
-}
-
-
-.edad {
-    display: flex;
-    margin: 0.2em;
-    align-items: center;
-    flex-direction:column;
-}
-
-
-.edad label {
-    margin: 0.1em;
-    color: #dee2e6;
-}
-
-
-.edad input {
-    color: #212529;
-    text-align: center;
-    border-radius: 8px;
-    border: 3px solid #fb8b24
-}
-
-
-.genero {
-    display: flex;
-    margin: 0.3em;
-    align-items: center;
-    flex-direction:column;
-}
-
-
-.genero label {
-    margin: 0.1em;
-    color: #dee2e6;
-}
-
-
-.genero input {
-    color: #dee2e6;
-    text-align: center;
-    border-radius: 8px;
-    border: 3px solid #fb8b24
-}
-
-
-.pais{
-    display: flex;
-    margin: 0.2em;
-    align-items: center;
-    flex-direction:column;
-    
-}
-
-
-.pais label {
-    margin: 0.1em;
-    color: #dee2e6;
-}
-
-
-.pais option {
-    color: #212529;
-    text-align: center;
-    border-radius: 8px;
-    border: 3px solid #fb8b24;
-}
-
-
-.mensaje {
-    display: flex;
-    margin: 0.2em;
-    align-items: center;
-    flex-direction:column;
-}
-
-
-.mensaje label {
-    margin: 0.1em;
-    color: #dee2e6;
-}
-
-
-.mensaje textarea {
-    color: #212529;
-    text-align: center;
-    border-radius: 8px;
-    border: 3px solid #fb8b24;
-}
-
-
-.boton-enviar input {
-    display: flex;
-    margin: 0 auto;
-}
-
-
-.boton-enviar {
-    display: flex;
+    grid-template-columns: 1fr;
+  }
+  .renault_12_ts {
     flex-direction: column;
-    margin: 1em;
     align-items: center;
-}
-
-
-.grupo-radio {
-    display: flex;
-    margin: 0.5em;
-    align-items: center;
-    text-align: center;
-}
-
-
-.grupo-radio label {
-    justify-content: center;
-    margin: 0.5em;
-    color: #e2e2e2;
-}
-
-
-.grupo-radio input {
-    color: #e2e2e2;
-    text-align: center;
-    border-radius: 8px;
-    border-top: #e2e2e2;
-}
-
-
-.calificar p {
-    color: #dee2e6;
-    margin: 0.5em;
-}
-
-
-button {
-    background-color: #ee9b00;
-    border: 4px solid #fb8b24;
-    border-radius: 8px;
-    color: #212529;
-    height: 40px;
-    width: 150px;
-    font-family:"Roboto Mono", sans-serif;
-}
-
-
-#mensaje {
-    width: 500px;
-    height: 250px;
-}
-
-
-.carousel-inner{
-    align-items: center;
-    justify-content: center;
-    max-width: 800px;
-}
-.link_manual {
-    text-align: center;
-    padding: 0.5em;
-}
-
-
-.link_manual a {
-    background-color: #ee9b00;
-    color: #212529;
-    border-radius: 5px;
-    border: 3px solid #fb8b24
-}
-
-
-.contenedor-seccion p {
-    text-align: center;
-    color: #dee2e6;
-    font-size: 20px;
-}
-
-
-.renault_12_ts {
-    background-color: #ee9b00;
-    border-radius: 8px;
-    border: 5px solid #fb8b24;
-    margin: 0.5em 0;
-}
-
-
-.renault_12_ts img{
-    max-width: 550px;
-    margin: 1em;
-    border: 5px solid #fb8b24;
-    border-radius: 8px;
-}
-
-
-.renault_12_ts h2 {
-    color: #212529;
-    margin: 0.5em;
-}
-
-
-.renault_12_ts p {
-    color: #212529;
-}
-
-
-.renault_12_ts_break {
-    background-color: #343C44;
-    border-radius: 8px;
-    margin: 0.5em 0;
-}
-
-
-.renault_12_ts_break img{
-    max-width: 350px;
-    float: left;
-    margin: 1em;
-    border: 2px solid white;
-    border-radius: 8px;
-}
-
-
-.renault_12_ts_break h2 {
-    text-align: center;
-    color: #e2e2e2;
-    margin: 0.5em;
-    padding: 16px;    
-}
-
-
-.renault_12_ts p {
-    text-align: center;
-}
-
-
-.renault_12_ts_video{
-    text-align: center;
-    background-color: #ee9b00;
-    border-radius: 8px;
-    border: 5px solid #fb8b24;
-    margin: 0.5em 0;
-}
-
-
-.renault_12_ts_video h2{
-    text-align: center;
-    text-transform: uppercase;
-    color:#212529;
-    font-size: 30px;
-    text-align: center;
-    background-color: #ee9b00;
-}
-
-
-.renault_12_ts_video p {
-    color: #212529;
-}
-
-
-.renault_12_ts_video video {
-    border-radius: 30px;
-    margin: 0.5em;
-    justify-content: center;
-    max-width: 800px;
-}
-
-
-.renault_12_ts_video h2 {
-    margin: 1em;
-}
-
-
-.renault_12_ts{
-    display: flex;
-}
-
-
-.texto {
-    display: flex;
+  }
+  .showcase .row {
     flex-direction: column;
+  }
+  .comienzo p {
+    padding: 0 0.5rem;
+  }
 }
 
-
-.texto h2 {
-    text-align: center;
-}
-
-
-footer {
-    text-align: center;
-    color:#212529;
-    font-size: 15px;
-    background-color: #ee9b00;
-    padding: 0.5em;
-    border: 3px solid #fb8b24;
-    border-radius: 5px;
-}
-
-
-.acercade img {
-    max-width: 250px;
-    margin: 1em;
-    border: 2px solid #fb8b24;
-    border-radius: 8px;
-}
-
-
-.acercade h2 {
-    text-transform: uppercase;
-    color: #212529;
-    background-color: #ee9b00;
-    border: 5px solid #fb8b24;
-    border-radius: 10px;
-}
-
-
-.renault12tsmio img {
-    max-width: 600px;
-    margin: 1em;
-    border: 2px solid #fb8b24;
-    border-radius: 8px;
-}
-
-
+/*# sourceMappingURL=style.css.map */
